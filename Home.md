@@ -16,13 +16,14 @@ import OnlineSimDriver from "./src";
 ...
 const apikey = 'apikey';
 const driver = new OnlineSimDriver(apikey)
-$api - driver.{apiname}()....
+$api - driver.{apiname}().{method}().then((result)....
 ```
 ### Params
 
 Name | Description
 | ----------------- | ------------ |
 apikey | your apikey from onlinesim.ru
+lang   | locale ru or en
 dev_id | your dev_id, not require
 
 ## API
