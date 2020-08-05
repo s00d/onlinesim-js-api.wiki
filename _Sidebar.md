@@ -14,6 +14,8 @@
 
 [GetFree API](https://github.com/s00d/onlinesim-js-api/wiki/GetFree) 
 
+[Use API in browser](https://github.com/s00d/onlinesim-js-api/wiki/browser) 
+
 ## HELP
 
 [Full English docs](https://onlinesim.ru/docs/api/en)
