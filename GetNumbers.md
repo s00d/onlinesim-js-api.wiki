@@ -14,7 +14,7 @@ const driver = new OnlineSimDriver('APIKEY').numbers().{method}();
 
 ```js 
 const driver = new OnlineSimDriver('APIKEY');
-const getter = driver.user().numbers()
+const getter = driver.numbers()
 
 getter.tariffs().then((result) => {
   console.log(result);
