@@ -12,7 +12,7 @@ npm install onlinesim-api
 ## Basic Usage
 
 ```js
-import OnlineSimDriver from "./src";
+import OnlineSimDriver from "onlinesim-api";
 ...
 const apikey = 'apikey';
 const driver = new OnlineSimDriver(apikey)
