@@ -6,13 +6,13 @@ Welcome to the onlinesim-api wiki!
 
 Require this package in your `package.json` or install it by running:
 ```
-npm install onlinesim-api
+npm install onlinesim-js-api
 ```
 
 ## Basic Usage
 
 ```js
-import OnlineSimDriver from "onlinesim-api";
+import OnlineSimDriver from "onlinesim-js-api";
 ...
 const apikey = 'apikey';
 const driver = new OnlineSimDriver(apikey)
