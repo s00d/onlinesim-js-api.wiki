@@ -9,7 +9,6 @@ const driver = new OnlineSimDriver('APIKEY').user().{method}();
 # Example
 
 ```js
-$request = new OnlineSimApi('apikey', 'dev_id');
 const driver = new OnlineSimDriver('APIKEY');
 driver.user().balance().then((result) => {
   console.log(result);
