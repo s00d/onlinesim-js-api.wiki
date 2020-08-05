@@ -27,7 +27,7 @@ getter.state().then((result) => {
   console.log(result);
 })
 // or
-getter.state(res.tzid).then((result) => {
+getter.stateOne(res.tzid).then((result) => {
   console.log(result);
 })
 
