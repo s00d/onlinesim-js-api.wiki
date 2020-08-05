@@ -23,7 +23,7 @@ $api - driver.{apiname}().{method}().then((result)....
 Name | Description
 | ----------------- | ------------ |
 apikey | your apikey from onlinesim.ru
-lang   | locale ru or en
+lang   | locale ru or en, not require
 dev_id | your dev_id, not require
 
 ## API
